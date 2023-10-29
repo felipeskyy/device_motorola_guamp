@@ -195,7 +195,7 @@ PRODUCT_PACKAGES += \
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.light-service.lineage
+    android.hardware.lights-service.guamp
     
 # LiveDisplay
 PRODUCT_PACKAGES += \
