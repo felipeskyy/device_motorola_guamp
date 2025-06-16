@@ -212,7 +212,8 @@ vendor/lib64/libfastcvopt.so
 vendor/lib64/libmdsprpc.so
 vendor/lib64/libsdsprpc.so
 
-# CapSense firmware
+# CapSense
+vendor/bin/capsense_reset
 vendor/firmware/AbovCapSense.BIN
 
 # Charger
