@@ -85,3 +85,6 @@ on property:ro.bootmode=mot-factory
 
 # on property:ro.build.type=userdebug
 #    start vendor.touchRec
+
+on property:ro.boot.revision=*
+    setprop ro.boot.hardware.revision ${ro.boot.revision}
