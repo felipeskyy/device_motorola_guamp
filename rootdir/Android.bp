@@ -4,6 +4,26 @@
 //
 
 prebuilt_etc {
+    name: "fstab.qcom",
+    src: "bin/fstab.qcom",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.mmi.overlay.rc",
+    src: "etc/init.mmi.overlay.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.recovery.touch.rc",
+    src: "etc/init.recovery.touch.rc",
+    sub_dir: "init",
+    recovery: true,
+}
+
+prebuilt_etc {
     name: "init.mmi.charge_only.rc",
     src: "etc/init.mmi.charge_only.rc",
     sub_dir: "init/hw",
@@ -118,3 +138,16 @@ sh_binary {
     src: "bin/init.qti.early_init.sh",
     vendor: true,
 }
+
+sh_binary {
+    name: "init.oem.fingerprint.sh",
+    src: "bin/init.oem.fingerprint.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.oem.fingerprint2.sh",
+    src: "bin/init.oem.fingerprint2.sh",
+    vendor: true,
+}
+
