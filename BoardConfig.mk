@@ -38,8 +38,8 @@ TARGET_SCREEN_DENSITY := 280
 
 # Filesystem
 TARGET_FS_CONFIG_GEN := \
-    $(DEVICE_PATH)/config.fs \
-    $(DEVICE_PATH)/mot_aids.fs
+    $(DEVICE_PATH)/configs/config.fs \
+    $(DEVICE_PATH)/configs/mot_aids.fs
 
 # GPS
 BOARD_VENDOR_QCOM_GPS_LOC_API_HARDWARE := default
@@ -49,27 +49,27 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := \
     hardware/motorola/vintf/device_framework_matrix.xml \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
     vendor/lineage/config/device_framework_matrix.xml
-DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/manifest.xml
+DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/configs/vintfmanifest.xml
 DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix.xml
-ODM_MANIFEST_FILES := $(DEVICE_PATH)/manifest-qva.xml
+ODM_MANIFEST_FILES := $(DEVICE_PATH)/configs/manifest-qva.xml
 
 ODM_MANIFEST_SKUS += b c d dc dn dnc fb fc fd fdc fdn fdnc fn fnc n nc
-ODM_MANIFEST_B_FILES := $(DEVICE_PATH)/sku/manifest_b.xml
-ODM_MANIFEST_C_FILES := $(DEVICE_PATH)/sku/manifest_c.xml
-ODM_MANIFEST_D_FILES := $(DEVICE_PATH)/sku/manifest_d.xml
-ODM_MANIFEST_DC_FILES := $(DEVICE_PATH)/sku/manifest_dc.xml
-ODM_MANIFEST_DN_FILES := $(DEVICE_PATH)/sku/manifest_dn.xml
-ODM_MANIFEST_DNC_FILES := $(DEVICE_PATH)/sku/manifest_dnc.xml
-ODM_MANIFEST_FB_FILES := $(DEVICE_PATH)/sku/manifest_fb.xml
-ODM_MANIFEST_FC_FILES := $(DEVICE_PATH)/sku/manifest_fc.xml
-ODM_MANIFEST_FD_FILES := $(DEVICE_PATH)/sku/manifest_fd.xml
-ODM_MANIFEST_FDC_FILES := $(DEVICE_PATH)/sku/manifest_fdc.xml
-ODM_MANIFEST_FDN_FILES := $(DEVICE_PATH)/sku/manifest_fdn.xml
-ODM_MANIFEST_FDNC_FILES := $(DEVICE_PATH)/sku/manifest_fdnc.xml
-ODM_MANIFEST_FN_FILES := $(DEVICE_PATH)/sku/manifest_fn.xml
-ODM_MANIFEST_FNC_FILES := $(DEVICE_PATH)/sku/manifest_fnc.xml
-ODM_MANIFEST_N_FILES := $(DEVICE_PATH)/sku/manifest_n.xml
-ODM_MANIFEST_NC_FILES := $(DEVICE_PATH)/sku/manifest_nc.xml
+ODM_MANIFEST_B_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_b.xml
+ODM_MANIFEST_C_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_c.xml
+ODM_MANIFEST_D_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_d.xml
+ODM_MANIFEST_DC_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_dc.xml
+ODM_MANIFEST_DN_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_dn.xml
+ODM_MANIFEST_DNC_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_dnc.xml
+ODM_MANIFEST_FB_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_fb.xml
+ODM_MANIFEST_FC_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_fc.xml
+ODM_MANIFEST_FD_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_fd.xml
+ODM_MANIFEST_FDC_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_fdc.xml
+ODM_MANIFEST_FDN_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_fdn.xml
+ODM_MANIFEST_FDNC_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_fdnc.xml
+ODM_MANIFEST_FN_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_fn.xml
+ODM_MANIFEST_FNC_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_fnc.xml
+ODM_MANIFEST_N_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_n.xml
+ODM_MANIFEST_NC_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_nc.xml
 
 # Kernel
 BOARD_BOOT_HEADER_VERSION := 2
@@ -175,10 +175,10 @@ BOARD_ROOT_EXTRA_SYMLINKS := \
 TARGET_USES_INTERACTION_BOOST := true
 
 # Properties
-TARGET_ODM_PROP += $(DEVICE_PATH)/odm.prop
-TARGET_PRODUCT_PROP += $(DEVICE_PATH)/product.prop
-TARGET_SYSTEM_EXT_PROP += $(DEVICE_PATH)/system_ext.prop
-TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
+TARGET_ODM_PROP += $(DEVICE_PATH)/configs/properties/odm.prop
+TARGET_PRODUCT_PROP += $(DEVICE_PATH)/configs/properties/product.prop
+TARGET_SYSTEM_EXT_PROP += $(DEVICE_PATH)/configs/properties/system_ext.prop
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/configs/properties/vendor.prop
 
 # RIL
 ENABLE_VENDOR_RIL_SERVICE := true
