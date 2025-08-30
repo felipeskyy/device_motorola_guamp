@@ -130,9 +130,6 @@ TARGET_MODULE_ALIASES += \
 BOARD_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/recovery/modules.load.recovery))
 RECOVERY_KERNEL_MODULES := $(BOARD_RECOVERY_KERNEL_MODULES_LOAD)
 
-# Media
-TARGET_USES_ION := true
-
 # Partitions
 -include vendor/lineage/config/BoardConfigReservedSize.mk
 
