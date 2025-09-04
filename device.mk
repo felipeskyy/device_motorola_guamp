@@ -192,10 +192,19 @@ PRODUCT_ENABLE_UFFD_GC := true
 PRODUCT_PACKAGES += \
     vendor.lineage.health-service.default
 
+<<<<<<< HEAD:device.mk
 # Lights
 PRODUCT_PACKAGES += \
     android.hardware.light-service.lineage
     
+=======
+# LiveDisplay
+PRODUCT_PACKAGES += \
+    vendor.lineage.livedisplay-service.sdm
+
+$(call soong_config_set,livedisplay_sdm,enable_dm,false)
+
+>>>>>>> 765591d (sm6225-common: Build LiveDisplay SDM HAL):common.mk
 # Media
 PRODUCT_PACKAGES += \
     libOmxCore \
@@ -219,6 +228,10 @@ PRODUCT_PACKAGES += \
     TurboPowerOverlay
 
 # LiveDisplay
+PRODUCT_PACKAGES += \
+    vendor.lineage.livedisplay-service.sdm
+
+$(call soong_config_set,livedisplay_sdm,enable_dm,false)
 $(call soong_config_set,livedisplay_sysfs,enable_ab,true)
 
 # NFC
