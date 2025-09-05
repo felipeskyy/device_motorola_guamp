@@ -215,6 +215,9 @@ PRODUCT_PACKAGES += \
     MotoCommonOverlay \
     TurboPowerOverlay
 
+# LiveDisplay
+$(call soong_config_set,livedisplay_sysfs,enable_ab,true)
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc@1.2-service \
