@@ -254,6 +254,10 @@ PRODUCT_PACKAGES += \
     TelephonyOverlayGuamp \
     WifiOverlayGuamp
 
+# RRO_Overlay
+PRODUCT_PACKAGES += \
+    OpenDeltaOverlayBengal
+
 PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
     NcmTetheringOverlay
