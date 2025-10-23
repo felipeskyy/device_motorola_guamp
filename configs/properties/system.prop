@@ -1,3 +1,4 @@
 # Display
 debug.hwui.use_hint_manager=true
 debug.hwui.target_cpu_time_percent=20
+sys.brightness.disable_gamma_conversion=true
