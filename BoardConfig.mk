@@ -189,6 +189,7 @@ TARGET_USE_AOSP_SURFACEFLINGER := true
 # Sepolicy
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 include device/motorola/guamp/sepolicy/SEPolicy.mk
+include device/lineage/sepolicy/libperfmgr/sepolicy.mk
 include hardware/motorola/sepolicy/qti/SEPolicy.mk
 
 # Security patch level
