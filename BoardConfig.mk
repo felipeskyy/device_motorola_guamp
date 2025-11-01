@@ -49,9 +49,9 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := \
     hardware/motorola/vintf/device_framework_matrix.xml \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
     vendor/lineage/config/device_framework_matrix.xml
-DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/configs/vintfmanifest.xml
+DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/configs/vintf/manifest.xml
 DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix.xml
-ODM_MANIFEST_FILES := $(DEVICE_PATH)/configs/manifest-qva.xml
+ODM_MANIFEST_FILES := $(DEVICE_PATH)/configs/vintf/manifest-qva.xml
 
 ODM_MANIFEST_SKUS += b c d dc dn dnc fb fc fd fdc fdn fdnc fn fnc n nc
 ODM_MANIFEST_B_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_b.xml
@@ -123,10 +123,7 @@ TARGET_MODULE_ALIASES += \
     wcd9xxx_dlkm.ko:audio_wcd9xxx.ko \
     wcd_core_dlkm.ko:audio_wcd_core.ko \
     wsa881x_analog_dlkm.ko:audio_wsa881x_analog.ko \
-    fs16xx_dlkm.ko:audio_snd_soc_fs16xx.ko
-
-# Kernel Modules - WLAN
-TARGET_MODULE_ALIASES += \
+    fs16xx_dlkm.ko:audio_snd_soc_fs16xx.ko \
     wlan.ko:qca_cld3_wlan.ko
 
 # Kernel Modules - Recovery
@@ -187,7 +184,7 @@ ENABLE_VENDOR_RIL_SERVICE := true
 BOARD_INCLUDE_RECOVERY_DTBO := true
 TARGET_RECOVERY_DENSITY := hdpi
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
-TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/rootdir/etc/fstab.qcom
+TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/rootdir/bin/fstab.qcom
 TARGET_RECOVERY_UI_MARGIN_HEIGHT := 43
 
 # SurfaceFlinger

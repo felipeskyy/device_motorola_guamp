@@ -79,12 +79,12 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libaudiopreprocessing \
     libbundlewrapper \
-    libdownmix \ 
+    libdownmix \
     libdynproc \
     libeffectproxy \
     libldnhncr \
     libqcompostprocbundle \
-    libqcomvisualizer \ 
+    libqcomvisualizer \
     libqcomvoiceprocessing \
     libreverbwrapper \
     libvisualizer \
@@ -192,12 +192,10 @@ PRODUCT_ENABLE_UFFD_GC := true
 PRODUCT_PACKAGES += \
     vendor.lineage.health-service.default
 
-<<<<<<< HEAD:device.mk
 # Lights
 PRODUCT_PACKAGES += \
     android.hardware.light-service.lineage
     
-=======
 # LiveDisplay
 PRODUCT_PACKAGES += \
     vendor.lineage.livedisplay-service.sdm \
@@ -206,7 +204,6 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set,livedisplay_sdm,enable_dm,false)
 $(call soong_config_set,livedisplay_sysfs,enable_se,true)
 
->>>>>>> 765591d (sm6225-common: Build LiveDisplay SDM HAL):common.mk
 # Media
 PRODUCT_PACKAGES += \
     libOmxCore \
@@ -327,7 +324,7 @@ $(foreach DEVICE_SKU, $(DEVICE_NFC_SKUS), \
 
 PRODUCT_COPY_FILES += \
 $(foreach DEVICE_SKU, $(DEVICE_COMPASS_SKUS), \
-    $(LOCAL_PATH)/configs/ermissions/unavail.android.hardware.sensor.compass.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(DEVICE_SKU)/unavail.android.hardware.sensor.compass.xml)
+    $(LOCAL_PATH)/configs/permissions/unavail.android.hardware.sensor.compass.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(DEVICE_SKU)/unavail.android.hardware.sensor.compass.xml)
 
 # Power
 PRODUCT_PACKAGES += \
@@ -344,7 +341,7 @@ PRODUCT_COPY_FILES += \
 
 # Ramdisk
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/rootdir/etc/fstab.qcom:$(TARGET_COPY_OUT_RAMDISK)/fstab.qcom
+    $(LOCAL_PATH)/rootdir/bin/fstab.qcom:$(TARGET_COPY_OUT_RAMDISK)/fstab.qcom
     
 # RFS MSM MPSS symlinks
 PRODUCT_PACKAGES += \
@@ -368,7 +365,6 @@ PRODUCT_PACKAGES += \
     init.mmi.charge_only.rc \
     init.mmi.chipset.rc \
     init.mmi.dalvik.rc \
-    init.mmi.debug.rc \
     init.mmi.rc \
     init.qcom.rc \
     init.qcom.recovery.rc \
