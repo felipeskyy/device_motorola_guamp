@@ -23,6 +23,7 @@ def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
     return f'{lib}_{partition}' if partition == 'vendor' else None
 
 namespace_imports = [
+    'device/motorola/guamp',
     'hardware/motorola',
     'hardware/qcom-caf/wlan',
     'vendor/qcom/opensource/display',
