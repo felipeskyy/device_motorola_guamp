@@ -76,8 +76,6 @@ vendor/lib/libbluetooth_audio_session_qti_2_1.so|16fa3b8b0afb56708094e736bf14633
 
 # Camera
 vendor/etc/init/android.hardware.camera.provider@2.4-service_64.rc:vendor/etc/init/android.hardware.camera.provider@2.4-service_64-qti.rc|1e73e1211f393a343644bca1df22b4cc1816a745
-vendor/lib64/libofflinelog.so;DUMMY_SHARED_LIB|c27394445197ee0e37fc5d3c9c30289228a0f9dd
-vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|84323df7a1133a86d9efdbe7430c1afc2c287373
 vendor/lib64/camera/com.mot.eeprom.mot_dw9767_s5kgm1st_eeprom.so
 vendor/lib64/camera/com.mot.eeprom.mot_gt24p64b_ov02b10_eeprom.so
 vendor/lib64/camera/com.mot.eeprom.mot_ov02b1b_otp.so
@@ -182,18 +180,20 @@ vendor/lib64/libjpege.so
 vendor/lib64/liblmutils-ns.so
 vendor/lib64/libmctfengine_stub.so
 vendor/lib64/libmmcamera_cac3.so
-vendor/lib64/libmmcamera_faceproc2.so
 vendor/lib64/libmmcamera_faceproc.so
+vendor/lib64/libmmcamera_faceproc2.so
 vendor/lib64/libmmcamera_lscv35.so
 vendor/lib64/libmmcamera_mfnr.so
 vendor/lib64/libmot_afd.so
 vendor/lib64/libmot_lux_standardization.so
+vendor/lib64/libofflinelog.so;DUMMY_SHARED_LIB|c27394445197ee0e37fc5d3c9c30289228a0f9dd
 vendor/lib64/libofflinelog.so
 vendor/lib64/libopencv.so
 vendor/lib64/libopestriping.so
 vendor/lib64/libswregistrationalgo.so
 vendor/lib64/libtfestriping.so
 vendor/lib64/libvidhance.so
+vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|84323df7a1133a86d9efdbe7430c1afc2c287373
 
 # Camera configs
 vendor/etc/camera/dual_golden_depth.bin
@@ -602,10 +602,8 @@ vendor/etc/libnfc-nci.conf
 vendor/etc/libnfc-nxp.conf
 vendor/lib64/libpn557_fw.so
 
-# OEM
+# OEM 
 vendor/etc/vhw.xml
-
-# dummy - from devon_g T2SNS33.73-22-3-19
 vendor/bin/motobox;SYMLINK=vendor/bin/expat|0dc638f31ff851e32a11b8172f517ed79c737c77
 
 # PASR manager - from devon_g T2SNS33.73-22-3-19
@@ -940,13 +938,13 @@ vendor/lib64/hw/vendor.qti.hardware.soter@1.0-impl.so|859ca42e0cbd88c896b174e753
 vendor/lib64/vendor.qti.hardware.soter@1.0.so|50b981cfc2fd780f2187fcd10a61347886b73173
 
 # Thermal - from devon_g T2SNS33.73-22-3-19
-vendor/lib/libthermalclient.so;DUMMY_SHARED_LIB|14142f9d898b07ffc6a0029b43b59dce871655ba
-vendor/lib64/libthermalclient.so;DUMMY_SHARED_LIB|b8d293dcffd67a14911afcc6b6b014c540317f11
 vendor/bin/thermal-engine
 vendor/etc/init/init_thermal-engine.rc
 vendor/etc/thermal-engine-guamp.conf
 vendor/etc/thermal-engine.conf
+vendor/lib/libthermalclient.so;DUMMY_SHARED_LIB|14142f9d898b07ffc6a0029b43b59dce871655ba
 vendor/lib/libthermalclient.so
+vendor/lib64/libthermalclient.so;DUMMY_SHARED_LIB|b8d293dcffd67a14911afcc6b6b014c540317f11
 vendor/lib64/libthermalclient.so
 
 # Time services - from devon_g T2SNS33.73-22-3-19
