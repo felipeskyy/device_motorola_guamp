@@ -71,6 +71,9 @@ ODM_MANIFEST_FNC_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_fnc.xml
 ODM_MANIFEST_N_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_n.xml
 ODM_MANIFEST_NC_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_nc.xml
 
+# Init
+TARGET_INIT_VENDOR_LIB := //$(DEVICE_PATH):libinit_guamp
+
 # Kernel
 BOARD_BOOT_HEADER_VERSION := 2
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
