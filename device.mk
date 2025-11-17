@@ -181,6 +181,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.health-service.qti
 
+# Init
+$(call soong_config_set,libinit,vendor_init_lib,libinit_guamp)
+
 # IPACM
 PRODUCT_PACKAGES += \
     ipacm \
