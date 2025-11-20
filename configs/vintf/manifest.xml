@@ -172,11 +172,13 @@
         <transport>hwbinder</transport>
         <fqname>@2.0::IIop/default</fqname>
     </hal>
+    <!--
     <hal format="hidl">
         <name>vendor.qti.hardware.perf</name>
         <transport>hwbinder</transport>
         <fqname>@2.2::IPerf/default</fqname>
     </hal>
+    -->
     <hal format="hidl">
         <name>vendor.qti.hardware.qseecom</name>
         <transport>hwbinder</transport>
