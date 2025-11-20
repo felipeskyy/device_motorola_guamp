@@ -555,13 +555,6 @@ vendor/lib64/vendor.qti.ims.rcsuce@1.2.so|97aea69433d7dfbfc371a9090c2a2aae454b06
 vendor/lib64/vendor.qti.imsrtpservice@3.0-service-Impl.so|e0fb13ee2ac98e90b93f5bbe1e4b41d2640148e0
 vendor/lib64/vendor.qti.imsrtpservice@3.0.so;MODULE_SUFFIX=_vendor|6d4b854e7ba91ef98398568c365a131cf4c01c93
 
-# IO prefetcher - from devon_g T2SNS33.73-22-3-19
-vendor/bin/hw/vendor.qti.hardware.iop@2.0-service|cf2043d3047237458692c1b2a0f43f274fc93951
-vendor/etc/init/vendor.qti.hardware.iop@2.0-service.rc|fd11367b2585702190ef2577ce2ce6fc68f3a2f8
-vendor/lib64/libqti-iopd-client.so|c59f9a3d6598ec5b2693569e85aefe46501ed13b
-vendor/lib64/libqti-iopd.so|92cb8569f017bea1e54fec5ce198e6771ca63e57
-vendor/lib64/vendor.qti.hardware.iop@2.0.so|46137df8ff9251ec1c83c642ac5e74f8b5898113
-
 # IPA firmware - from devon_g T2SNS33.73-22-3-19
 vendor/etc/init/ipa_fws.rc|f1826b81077f51470c97781823f109f12361ac8b
 
@@ -605,10 +598,6 @@ vendor/lib64/libpn557_fw.so
 # OEM 
 vendor/etc/vhw.xml
 vendor/bin/motobox;SYMLINK=vendor/bin/expat|0dc638f31ff851e32a11b8172f517ed79c737c77
-
-# Perf - from devon_g T2SNS33.73-22-3-19
-vendor/lib/libqti-util.so|9a071a7fe1eab09cdef14b3bb44d9e178175ee9f
-vendor/lib64/libqti-util.so|f950c1fe75f8e02e0bc0febb1657d05327ea93e5
 
 # Peripheral manager - from devon_g T2SNS33.73-22-3-19
 vendor/bin/pm-proxy|8ea5c65add4af2dd1503023e8cfdcdf76b961c88
