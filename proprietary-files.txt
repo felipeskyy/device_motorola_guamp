@@ -199,6 +199,10 @@ vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|84323df7a11
 vendor/etc/camera/dual_golden_depth.bin
 vendor/etc/camera/vidhance_calibration
 
+# CarrierSettings
+product/etc/CarrierSettings/carrier_list.pb
+product/etc/CarrierSettings/others.pb
+
 # CDSP - from devon_g T2SNS33.73-22-3-19
 vendor/bin/cdsprpcd|2257675e907dce9ed4a328d66caae44096221bb8
 vendor/etc/init/vendor.qti.cdsprpc-service.rc|36772b70216796e8ef19376d9c6a81ee9ffff549
