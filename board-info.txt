@@ -1,1 +1,3 @@
 require board=bengal|guamp
+require version-baseband=1.0.c7-00040-KAMORTA_GEN_PACK-1.438466.25
+require version-trustzone=TZ.XF.5.1-01073-1
