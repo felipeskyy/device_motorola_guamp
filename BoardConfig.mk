@@ -74,6 +74,7 @@ ODM_MANIFEST_NC_FILES := $(DEVICE_PATH)/configs/vintf/sku/manifest_nc.xml
 # Kernel
 BOARD_BOOT_HEADER_VERSION := 2
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
+BOARD_RAMDISK_USE_LZ4 := true
 BOARD_KERNEL_BASE := 0x00000000
 BOARD_KERNEL_CMDLINE := \
     androidboot.console=ttyMSM0 \
