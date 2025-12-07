@@ -3,4 +3,9 @@ himax_v3_mmi.ko
 ili9882_mmi.ko
 chipone_tddi_mmi.ko
 nova_0flash_mmi.ko
+adsp_loader_dlkm.ko
+apr_dlkm.ko
+q6_dlkm.ko
+q6_pdr_dlkm.ko
+q6_notifier_dlkm.ko
 exfat.ko
