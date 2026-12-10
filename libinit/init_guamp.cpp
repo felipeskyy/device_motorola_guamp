@@ -28,19 +28,19 @@ void dalvik_load_properties() {
     sysinfo(&sys);
 
     if (sys.totalram >= 5ull * 1024 * 1024 * 1024) {
-        PropertyOverride("dalvik.vm.heapstartsize", "12m");
+        PropertyOverride("dalvik.vm.heapstartsize", "16m");
         PropertyOverride("dalvik.vm.heapgrowthlimit", "256m");
         PropertyOverride("dalvik.vm.heapsize", "512m");
         PropertyOverride("dalvik.vm.heaptargetutilization", "0.5");
-        PropertyOverride("dalvik.vm.heapminfree", "6m");
-        PropertyOverride("dalvik.vm.heapmaxfree", "24m");
+        PropertyOverride("dalvik.vm.heapminfree", "8m");
+        PropertyOverride("dalvik.vm.heapmaxfree", "32m");
     } else {
         PropertyOverride("dalvik.vm.heapstartsize", "8m");
         PropertyOverride("dalvik.vm.heapgrowthlimit", "192m");
         PropertyOverride("dalvik.vm.heapsize", "512m");
-        PropertyOverride("dalvik.vm.heaptargetutilization", "0.75");
-        PropertyOverride("dalvik.vm.heapminfree", "512k");
-        PropertyOverride("dalvik.vm.heapmaxfree", "8m");
+        PropertyOverride("dalvik.vm.heaptargetutilization", "0.6");
+        PropertyOverride("dalvik.vm.heapminfree", "8m");
+        PropertyOverride("dalvik.vm.heapmaxfree", "16m");
     }
 }
 }  // anonymous namespace
