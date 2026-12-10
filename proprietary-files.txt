@@ -630,8 +630,6 @@ vendor/lib/libperfioctl.so|792c14e64aa6f83832127238f648394da51e27ce
 vendor/lib/libqti-perfd-client.so|f5079a0428b718d596d16c2de4bd028665cc7028
 vendor/lib/libqti-perfd.so|b6e027e807c18281a55246e63645dadae97f7294
 vendor/lib/libqti-util.so|9a071a7fe1eab09cdef14b3bb44d9e178175ee9f
-vendor/lib64/liblearningmodule.so|7f67a39fa9e0e6f025f6c83781e0285fd761c8ab
-vendor/lib64/libmeters.so|9cf308332932a90fdf9390a1a4a140746451a522
 vendor/lib64/libperfconfig.so|8f8763223e748a6ddda1cf21c5d9c6c722bbab3c
 vendor/lib64/libperfgluelayer.so|c10bb3139e9876523336af6978334cd651fe5fcc
 vendor/lib64/libperfioctl.so|dfc454663c7a0814d16cf3123af94a12de794363
