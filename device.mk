@@ -367,7 +367,6 @@ PRODUCT_PACKAGES += \
     fstab.qcom \
     init.mmi.charge_only.rc \
     init.mmi.chipset.rc \
-    init.mmi.dalvik.rc \
     init.mmi.rc \
     init.qcom.rc \
     init.qcom.recovery.rc \
